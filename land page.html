@@ -1,0 +1,317 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TS SHOP</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#111;
+      color:white;
+    }
+
+    /* HEADER */
+
+    header{
+      background:#1a1a1a;
+      padding:20px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      border-bottom:2px solid #2b2b2b;
+    }
+
+    .logo{
+      font-size:30px;
+      font-weight:bold;
+      color:#00ff88;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:20px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#00ff88;
+    }
+
+    .btn{
+      background:#00ff88;
+      color:#111;
+      border:none;
+      padding:10px 18px;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+
+    /* BANNER */
+
+    .banner{
+      height:350px;
+      background:linear-gradient(rgba(0,0,0,0.6),
+      rgba(0,0,0,0.6)),
+      url("imagens/banner.jpg");
+
+      background-size:cover;
+      background-position:center;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+    }
+
+    .banner h1{
+      font-size:50px;
+      margin-bottom:10px;
+    }
+
+    .banner p{
+      font-size:20px;
+      color:#ddd;
+    }
+
+    /* PRODUTOS */
+
+    .produtos{
+      padding:50px;
+    }
+
+    .titulo{
+      font-size:35px;
+      margin-bottom:30px;
+      color:#00ff88;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#1a1a1a;
+      border-radius:15px;
+      overflow:hidden;
+      border:1px solid #2b2b2b;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      border-color:#00ff88;
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card h3{
+      margin-bottom:10px;
+    }
+
+    .preco{
+      font-size:22px;
+      color:#00ff88;
+      margin-bottom:15px;
+      font-weight:bold;
+    }
+
+    .comprar{
+      display:block;
+      text-align:center;
+      background:#00ff88;
+      color:#111;
+      text-decoration:none;
+      padding:12px;
+      border-radius:10px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .comprar:hover{
+      background:#00cc6d;
+    }
+
+    footer{
+      background:#1a1a1a;
+      padding:25px;
+      text-align:center;
+      color:#888;
+      margin-top:50px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">TSSHOP</div>
+
+    <nav>
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Produtos</a></li>
+        <li><a href="#">Contato</a></li>
+      </ul>
+    </nav>
+
+    <button class="btn">Carrinho</button>
+
+  </header>
+
+  <!-- BANNER -->
+
+  <section class="banner">
+
+    <div>
+      <h1>Promoções Imperdíveis</h1>
+      <p>Os melhores E-Books pelo menor preço</p>
+    </div>
+
+  </section>
+
+  <!-- PRODUTOS -->
+
+  <section class="produtos">
+
+    <h2 class="titulo">Produtos</h2>
+
+    <div class="grid">
+
+      <!-- PRODUTO 1 -->
+
+      <div class="card">
+
+        <img src="imagens/banner.webp" alt="Tênis">
+
+        <div class="card-content">
+
+          <h3>Harry Potter e Pedra Filosofal </h3>
+
+          <div class="preco">R$ 132,90</div>
+
+          <a class="comprar"
+             href="https://www.asaas.com/c/8mqb474bkmwut8hr"
+             target="_blank">
+
+             Comprar Agora
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUTO 2 -->
+
+      <div class="card">
+
+        <img src="imagens/OIP.webp" alt="Celular">
+
+        <div class="card-content">
+
+          <h3>Harry Potter e o Calice de Fogo</h3>
+
+          <div class="preco">R$ 125,90</div>
+
+          <a class="comprar"
+             href="https://www.asaas.com/c/eqpcagjo6956b5qb"
+             target="_blank">
+
+             Comprar Agora
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUTO 3 -->
+
+      <div class="card">
+
+        <img src="imagens/reli.webp" alt="Fone">
+
+        <div class="card-content">
+
+          <h3>Harry Potter e as reliquias da Morte</h3>
+
+          <div class="preco">R$ 290,90</div>
+
+          <a class="comprar"
+             href="https://www.asaas.com/c/8tn92uu45kb1n3ka"
+             target="_blank">
+
+             Comprar Agora
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+<!-- PRODUTO 4 -->
+
+<div class="card">
+
+  <img src="imagens/produto4.jpg" alt="Produto">
+
+  <div class="card-content">
+
+    <h3>Todos Os Livros - Completos</h3>
+
+    <div class="preco">R$ 559,90</div>
+
+    <a class="comprar"
+       href="https://www.asaas.com/c/eb04h9xalk8azhxu"
+       target="_blank">
+
+       Comprar Agora
+
+    </a>
+
+  </div>
+
+</div>
+
+  <!-- FOOTER -->
+
+  <footer>
+    © 2026 TSSHOP - Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
